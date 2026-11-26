@@ -101,3 +101,7 @@
 
 - [Higgsfield - Video content generation](https://higgsfield.ai/)
 - [Picassoia - NSFW Image Generator](https://picassoia.com/generator/en/ai/nsfw-not-safe-for-work-ai)
+
+## Agents
+
+- [Hermes Agent - self-improving AI agent with a built-in learning loop](https://github.com/nousresearch/hermes-agent)
