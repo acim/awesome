@@ -362,7 +362,7 @@
 - [Collection of tools and libraries including linters and static analysis](https://github.com/dominikh/go-tools)
 - [GopherCI helps you maintain high-quality Go projects by checking each GitHub pull request](https://github.com/bradleyfalzon/gopherci)
 - [SonarQube](https://medium.com/red6-es/go-for-sonarqube-ffff5b74f33a)
-- [Overview of tooling](https://www.alexedwards.net/blog/an-overview-of-go-tooling)
+- [Overview of tooling](https://www.alexedwards.net/blog/an-overview-of-go-tooling-v2)
 - [Find outdated dependencies](https://github.com/psampaz/go-mod-outdated)
 - [Using Makefiles for Go](https://danishpraka.sh/2019/12/07/using-makefiles-for-go.html)
 - [ko - tool for building and deploying Golang applications to Kubernetes](https://github.com/google/ko)
