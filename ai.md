@@ -71,6 +71,7 @@
 - [postgres-mcp - connect your coding agent to PostgreSQL](https://github.com/microsoft/postgres-mcp)
 - [rea - reverse engineer anything with agents](https://github.com/morluto/rea)
 - [LogBrew MCP - production errors, logs, and traces for your coding agent](https://docs.logbrew.co/guides/mcp)
+- [Health Vietnam MCP - zero-auth Streamable HTTP clinical MCP server, OpenAPI 3.1 API, and 5 SKILL.md agent skills](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp)
 
 ## Agentic Cloud Software Development
 
