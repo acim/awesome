@@ -208,6 +208,7 @@ Link:
 - [Ucraft Logo Maker](https://www.ucraft.com/free-logo-maker)
 - [AppMockUp - Generate mock-ups for Android and iPhones](https://app-mockup.com/)
 - [AppScreen - Free App Store and Google Play screenshot maker in the browser](https://appscreen.pro)
+- [SpokesX Video Bitrate & File Size Calculator - Free browser calculator for HTML5 video LCP buffer, Bits-Per-Pixel (BPP), H.264/H.265/VP9/AV1 bitrate, and file sizes](https://www.spokesx.com/tools/video-bitrate-file-size-calculator)
 - [Webframe - Thousands of design inspiration based on real websites](https://webframe.xyz/)
 - [Remove BG - Delete the background from your images](https://www.remove.bg/)
 - [Unscreen - remove.bg for gifs and videos](https://www.unscreen.com/)
