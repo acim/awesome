@@ -91,6 +91,7 @@
 - [Summarize any YouTube video in seconds](https://slidespeak.co/free-tools/summarize-youtube-video)
 - [unsloth - GUI to run and train LLMs and diffusion models, including Qwen3.8, Kimi K3, MiniMax-H3, Gemma 4, DeepSeek-V4](https://github.com/unslothai/unsloth)
 - [Graft - faster, cheaper, with contextual understanding specific to your codebase](https://github.com/trailhq/Graft)
+- [A7s Builder - MIT open-source agent-native full-stack AI app builder and SaaS starter for Cloudflare Workers, D1, R2, and TanStack Start](https://github.com/A7s-AI/a7s-builder)
 
 ## Design
 
