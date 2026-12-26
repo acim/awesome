@@ -24,6 +24,7 @@
 - [Sourcegraph - find answers faster with code search across multiple repos and commits](https://sourcegraph.com/search)
 - [SSH Best Practices using Certificates, 2FA and Bastions](https://goteleport.com/blog/how-to-ssh-properly)
 - [blacksmith - twice as fast GitHub actions](https://www.blacksmith.sh/)
+- [Zetrenoid](https://zetrenoid.com) - 13 free browser-based data tools for CSV, Excel, JSONL, Parquet and SQLite files; no signup and files stay in the browser.
 
 ## Linux
 
