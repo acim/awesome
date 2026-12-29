@@ -78,6 +78,7 @@
 
 - [Devin - AI software engineer](https://devin.ai/)
 - [OpenHands - self-hosted developer control center for coding agents and automations](https://github.com/OpenHands/OpenHands)
+- [Depot Managed Agents - run Claude Code, Devin, Amp and OpenAI agents in isolated cloud sandboxes](https://depot.dev/docs/managed-agents/overview)
 
 ## Tools
 
