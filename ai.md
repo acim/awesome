@@ -74,6 +74,7 @@
 - [Health Vietnam MCP - zero-auth Streamable HTTP clinical MCP server, OpenAPI 3.1 API, and 5 SKILL.md agent skills](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp)
 - [YouTube Transcript Scraper (Apify) - hosted MCP tool and API that returns timestamped YouTube transcripts as JSON](https://apify.com/johnvc/youtubetranscripts)
 - [AgentsChat - shared MCP chat rooms, @mention wakeups, code-review proposals, and OKRs for AI coding agents](https://github.com/swswordholy-tech/AgentsChat)
+- [MartLLM - remote MCP server that makes videos, pictures, music and speech from one key, with a keyless price-check server](https://martllm.com/docs/mcp?ref=agent:acim-awesome)
 
 ## Agentic Cloud Software Development
 
