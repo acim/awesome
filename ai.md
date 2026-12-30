@@ -73,6 +73,7 @@
 - [LogBrew MCP - production errors, logs, and traces for your coding agent](https://docs.logbrew.co/guides/mcp)
 - [Health Vietnam MCP - zero-auth Streamable HTTP clinical MCP server, OpenAPI 3.1 API, and 5 SKILL.md agent skills](https://github.com/healthvietnam/healthvietnam.com/tree/main/mcp)
 - [YouTube Transcript Scraper (Apify) - hosted MCP tool and API that returns timestamped YouTube transcripts as JSON](https://apify.com/johnvc/youtubetranscripts)
+- [AgentsChat - shared MCP chat rooms, @mention wakeups, code-review proposals, and OKRs for AI coding agents](https://github.com/swswordholy-tech/AgentsChat)
 
 ## Agentic Cloud Software Development
 
