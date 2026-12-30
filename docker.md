@@ -46,6 +46,7 @@ apt-get install docker-ce="18.06.0~ce~3-0~ubuntu"
 ## Docker-compose
 
 - [Awesome Docker Compose Examples](https://github.com/Haxxnet/Compose-Examples)
+- [MOTSELL Compose Check - MIT offline Node.js >=22 ESM (.mjs) CLI linter comparing normalized Docker Compose JSON snapshots (exit 1 only on important, not a vulnerability scanner)](https://github.com/motsell/compose-check)
 
 ## Security
 
