@@ -21,6 +21,7 @@
 - [Pi - minimal terminal coding harness](https://github.com/badlogic/pi-mono/tree/main/packages/coding-agent)
 - [Hermes Agent - self-improving AI agent](https://github.com/nousresearch/hermes-agent)
 - [herdr - agent multiplexer](https://github.com/ogulcancelik/herdr)
+- [Alook - open-source multiplayer AI team chat for teams, clients & local agents (Claude Code, Codex, OpenCode)](https://alook.ai/multiplayer-ai)
 
 ## LLM Servers
 
