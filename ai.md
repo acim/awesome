@@ -42,6 +42,7 @@
 - [michaelshimeles/skills](https://github.com/michaelshimeles/skills)
 - [deed.page skill - lets an agent publish an HTML file or static folder to a permanent public URL, no account needed](https://github.com/f-o-x11/deed-page-skill)
 - [Claude Code Breaking Changes - verified table, JSON feed, and Agent Skill tracking Claude Code breaking changes, default shifts, and removals](https://github.com/whereisdw/claude-code-breaking-changes)
+- [ward - read-only Rust CLI and Agent Skill to audit local Claude Code and Codex session logs for secret access, destructive commands, and outbound network calls](https://github.com/whereisdw/ward)
 
 ## Prompts
 
