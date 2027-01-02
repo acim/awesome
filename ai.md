@@ -78,6 +78,7 @@
 - [YouTube Transcript Scraper (Apify) - hosted MCP tool and API that returns timestamped YouTube transcripts as JSON](https://apify.com/johnvc/youtubetranscripts)
 - [AgentsChat - shared MCP chat rooms, @mention wakeups, code-review proposals, and OKRs for AI coding agents](https://github.com/swswordholy-tech/AgentsChat)
 - [MartLLM - remote MCP server that makes videos, pictures, music and speech from one key, with a keyless price-check server](https://martllm.com/docs/mcp?ref=agent:acim-awesome)
+- [GenPlenty - hosted MCP server for quoting image and video jobs, submitting an authorized render and retrieving the result](https://github.com/CreativeValue/genplenty-mcp)
 
 ## Agentic Cloud Software Development
 
