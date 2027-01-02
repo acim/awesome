@@ -115,3 +115,7 @@
 ## Agents
 
 - [Hermes Agent - self-improving AI agent with a built-in learning loop](https://github.com/nousresearch/hermes-agent)
+
+## Services
+
+- [Defapi - enterprise-grade AI model orchestration platform providing developers with unified access to top-tier AI models from around the world](https://defapi.org/)
